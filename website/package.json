@@ -1,0 +1,28 @@
+{
+  "name": "yukino-website",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Yukino v2 — 《我的青春恋爱物语果然有问题》主题 GitHub 门面官网",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "qa": "node scripts/qa-screenshot.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8"
+  }
+}
