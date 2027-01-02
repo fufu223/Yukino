@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/kuromoji/
+src-tauri/target/
+src-tauri/gen/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+docs/verification/logs/

@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f2f7fd;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eaf3fd;
+  --bg-bubble: #f0f6fe;
+  --brand-sky: #2582dc;
+  --brand-sky-hover: #1d6fc2;
+  --brand-deep: #13223d;
+  --brand-deep-term: #0a1426;
+  --brand-rose: #e04b66;
+  --text-primary: #13223d;
+  --text-secondary: #526784;
+  --border-default: rgba(19, 34, 61, 0.1);
+  --status-success: #22b07d;
+  --status-warning: #d97706;
+  --status-error: #e04b66;
+  --status-info: #2582dc;
+  --font-display: "Noto Serif SC", "Source Han Serif SC", "STZhongsong", "SimSun", serif;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  button,
+  a {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--brand-sky);
+    outline-offset: 2px;
+  }
+
+  ruby rt {
+    font-size: 0.56em;
+    font-weight: 500;
+    opacity: 0.85;
+    letter-spacing: 0.02em;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono);
+  }
+
+  /* Live 8-frame Yukino idle sprite */
+  .pet-viewport {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 384 / 416;
+    overflow: hidden;
+  }
+
+  .pet-strip {
+    width: 800%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: 100% 100%;
+    animation: pet-idle 1.32s steps(8) infinite;
+    will-change: transform;
+  }
+}
+
+@keyframes pet-idle {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.pet-bounce {
+  animation: pet-spring 0.42s cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+@keyframes pet-spring {
+  0% {
+    transform: scale(1, 1) translateY(0);
+  }
+  28% {
+    transform: scale(1.06, 0.92) translateY(6px);
+  }
+  62% {
+    transform: scale(0.97, 1.04) translateY(-10px);
+  }
+  100% {
+    transform: scale(1, 1) translateY(0);
+  }
+}
+
+/* Subtle 3-bar audio waveform */
+.wave {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+  width: 14px;
+  flex: 0 0 auto;
+}
+
+.wave i {
+  display: block;
+  width: 2.5px;
+  border-radius: 2px;
+  background: currentColor;
+  height: 4px;
+  transition: height 0.15s ease;
+}
+
+.wave i:nth-child(2) {
+  height: 8px;
+}
+
+.wave i:nth-child(3) {
+  height: 5px;
+}
+
+.is-playing .wave i {
+  animation: wave-bar 0.58s ease-in-out infinite alternate;
+}
+
+.is-playing .wave i:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.is-playing .wave i:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+@keyframes wave-bar {
+  from {
+    height: 3px;
+  }
+  to {
+    height: 12px;
+  }
+}
+
+/* Single primary effect: floating frosted glass capsule navigation */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 10px 30px rgba(19, 34, 61, 0.12);
+}
+
+/* Hero scrim for crisp legibility on desktop without covering Yukino or Pan-san */
+.hero-scrim {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.2) 0%,
+      rgba(19, 34, 61, 0.05) 44%,
+      rgba(19, 34, 61, 0.7) 100%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(19, 34, 61, 0.56) 0%,
+      rgba(19, 34, 61, 0.18) 46%,
+      rgba(19, 34, 61, 0.03) 100%
+    );
+}
+
+.hero-text-shadow {
+  text-shadow: 0 8px 28px rgba(13, 25, 48, 0.45);
+}
+
+.hero-sub-shadow {
+  text-shadow: 0 2px 12px rgba(13, 25, 48, 0.42);
+}
+
+.cmd-pre {
+  margin: 0;
+  padding: 18px 20px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.78;
+  overflow-x: auto;
+  white-space: pre;
+  color: #edf4ff;
+}
+
+.cmd-pre .prompt {
+  opacity: 0.5;
+  user-select: none;
+  margin-right: 8px;
+}
+
+.cmd-pre .comment {
+  color: #7ea0cb;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pet-strip,
+  .pet-bounce,
+  .is-playing .wave i {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

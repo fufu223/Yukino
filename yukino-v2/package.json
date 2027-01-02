@@ -1,0 +1,62 @@
+{
+  "name": "yukino-v2",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Yukino v2 — commercial-grade desktop AI companion (Tauri 2 + React 19 + PixiJS 8)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "assets": "node scripts/optimize-assets.mjs",
+    "prepare:kuromoji": "node scripts/copy-kuromoji.mjs",
+    "postinstall": "node scripts/copy-kuromoji.mjs && node scripts/gen-icons.mjs",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@pixi/core": "^6.5.10",
+    "@pixi/display": "^6.5.10",
+    "@pixi/loaders": "^6.5.10",
+    "@pixi/math": "^6.5.10",
+    "@pixi/sprite": "^6.5.10",
+    "@pixi/ticker": "^6.5.10",
+    "@pixi/utils": "^6.5.10",
+    "@pixiv/three-vrm": "^3.7.0",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.6.0",
+    "lucide-react": "^1.98.0",
+    "motion": "^15.0.4",
+    "pixi-live2d-display": "^0.4.0",
+    "pixi.js": "^6.5.10",
+    "pixi8": "npm:pixi.js@^8.24.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "kuromoji": "^0.1.2",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12",
+    "ws": "^8.23.4"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "@tauri-apps/cli",
+      "core-js"
+    ]
+  }
+}

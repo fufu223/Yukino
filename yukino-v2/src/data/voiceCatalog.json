@@ -1,0 +1,2728 @@
+{
+  "version": 2,
+  "counts": {
+    "recorded": 56,
+    "formLines": 30,
+    "forms": 10
+  },
+  "forms": [
+    {
+      "id": "default",
+      "label": "默认 · 冬服西装",
+      "description": "经典校服，雪乃的日常姿态。",
+      "accent": "#295b6b",
+      "snow": true,
+      "lines": [
+        {
+          "file": "form_v2_default_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "default",
+          "jp": "……用があるなら、手短に済ませてちょうだい。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "用",
+              "reading": "よう"
+            },
+            {
+              "base": "があるなら、",
+              "reading": ""
+            },
+            {
+              "base": "手短",
+              "reading": "てみじか"
+            },
+            {
+              "base": "に",
+              "reading": ""
+            },
+            {
+              "base": "済ませ",
+              "reading": "すませ"
+            },
+            {
+              "base": "てちょうだい。",
+              "reading": ""
+            }
+          ],
+          "cn": "……有事的话，就请简短地说完。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_default_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "default",
+          "jp": "魚を与えるんじゃなくて、釣り方を教えるだけよ。",
+          "ruby": [
+            {
+              "base": "魚",
+              "reading": "さかな"
+            },
+            {
+              "base": "を",
+              "reading": ""
+            },
+            {
+              "base": "与える",
+              "reading": "あたえる"
+            },
+            {
+              "base": "んじゃなくて、",
+              "reading": ""
+            },
+            {
+              "base": "釣り",
+              "reading": "つり"
+            },
+            {
+              "base": "方",
+              "reading": "かた"
+            },
+            {
+              "base": "を",
+              "reading": ""
+            },
+            {
+              "base": "教える",
+              "reading": "おしえる"
+            },
+            {
+              "base": "だけよ。",
+              "reading": ""
+            }
+          ],
+          "cn": "不是给你鱼，只是教你钓鱼的方法罢了。",
+          "durationMs": 4325
+        },
+        {
+          "file": "form_v2_default_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "default",
+          "jp": "……静かでいいわね。読書にはちょうどいいわ。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "静か",
+              "reading": "しずか"
+            },
+            {
+              "base": "でいいわね。",
+              "reading": ""
+            },
+            {
+              "base": "読書",
+              "reading": "どくしょ"
+            },
+            {
+              "base": "にはちょうどいいわ。",
+              "reading": ""
+            }
+          ],
+          "cn": "……安静些真好。正适合读书。",
+          "durationMs": 4250
+        }
+      ]
+    },
+    {
+      "id": "summer_uniform",
+      "label": "夏季校服",
+      "description": "五到九月的清爽夏装。",
+      "accent": "#3b7f8c",
+      "snow": false,
+      "lines": [
+        {
+          "file": "form_v2_summer_uniform_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "summer_uniform",
+          "jp": "暑いからって、だらしない格好しないで。",
+          "ruby": [
+            {
+              "base": "暑い",
+              "reading": "あつい"
+            },
+            {
+              "base": "からって、だらしない",
+              "reading": ""
+            },
+            {
+              "base": "格好",
+              "reading": "かっこう"
+            },
+            {
+              "base": "しないで。",
+              "reading": ""
+            }
+          ],
+          "cn": "别因为天热就穿得邋里邋遢的。",
+          "durationMs": 4025
+        },
+        {
+          "file": "form_v2_summer_uniform_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "summer_uniform",
+          "jp": "……アイスティー、淹れたわ。あなたも飲む？",
+          "ruby": [
+            {
+              "base": "……アイスティー、淹れたわ。あなたも",
+              "reading": ""
+            },
+            {
+              "base": "飲む",
+              "reading": "のむ"
+            },
+            {
+              "base": "？",
+              "reading": ""
+            }
+          ],
+          "cn": "……冰红茶泡好了。你也要喝吗？",
+          "durationMs": 4175
+        },
+        {
+          "file": "form_v2_summer_uniform_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "summer_uniform",
+          "jp": "夏は少し苦手なの。……日差しが強すぎるわ。",
+          "ruby": [
+            {
+              "base": "夏",
+              "reading": "なつ"
+            },
+            {
+              "base": "は",
+              "reading": ""
+            },
+            {
+              "base": "少し",
+              "reading": "すこし"
+            },
+            {
+              "base": "苦手",
+              "reading": "にがて"
+            },
+            {
+              "base": "なの。……",
+              "reading": ""
+            },
+            {
+              "base": "日差し",
+              "reading": "ひざし"
+            },
+            {
+              "base": "が",
+              "reading": ""
+            },
+            {
+              "base": "強",
+              "reading": "つよ"
+            },
+            {
+              "base": "すぎるわ。",
+              "reading": ""
+            }
+          ],
+          "cn": "我不太擅长夏天。……阳光太强烈了。",
+          "durationMs": 4175
+        }
+      ]
+    },
+    {
+      "id": "winter_shirt",
+      "label": "冬季白衬衫",
+      "description": "脱下外套后的轻便冬装。",
+      "accent": "#51687a",
+      "snow": true,
+      "lines": [
+        {
+          "file": "form_v2_winter_shirt_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "winter_shirt",
+          "jp": "ブレザーがないと、少し動きやすいわね。",
+          "ruby": [
+            {
+              "base": "ブレザーがないと、",
+              "reading": ""
+            },
+            {
+              "base": "少し",
+              "reading": "すこし"
+            },
+            {
+              "base": "動き",
+              "reading": "うごき"
+            },
+            {
+              "base": "やすいわね。",
+              "reading": ""
+            }
+          ],
+          "cn": "不穿西装外套，行动起来倒是轻松些。",
+          "durationMs": 4025
+        },
+        {
+          "file": "form_v2_winter_shirt_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "winter_shirt",
+          "jp": "……まだ資料が終わってないの。邪魔しないで。",
+          "ruby": [
+            {
+              "base": "……まだ",
+              "reading": ""
+            },
+            {
+              "base": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "base": "が",
+              "reading": ""
+            },
+            {
+              "base": "終わっ",
+              "reading": "おわっ"
+            },
+            {
+              "base": "てないの。",
+              "reading": ""
+            },
+            {
+              "base": "邪魔",
+              "reading": "じゃま"
+            },
+            {
+              "base": "しないで。",
+              "reading": ""
+            }
+          ],
+          "cn": "……资料还没做完。别打扰我。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_winter_shirt_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "winter_shirt",
+          "jp": "手伝うって言うなら、……そっち、頼める？",
+          "ruby": [
+            {
+              "base": "手伝う",
+              "reading": "てつだう"
+            },
+            {
+              "base": "って",
+              "reading": ""
+            },
+            {
+              "base": "言う",
+              "reading": "いう"
+            },
+            {
+              "base": "なら、……そっち、",
+              "reading": ""
+            },
+            {
+              "base": "頼める",
+              "reading": "たのめる"
+            },
+            {
+              "base": "？",
+              "reading": ""
+            }
+          ],
+          "cn": "如果说要帮忙的话，……那边，能拜托你吗？",
+          "durationMs": 4100
+        }
+      ]
+    },
+    {
+      "id": "sweater_vest",
+      "label": "浅蓝针织背心",
+      "description": "微凉日子里的温柔叠穿。",
+      "accent": "#5c7f9b",
+      "snow": true,
+      "lines": [
+        {
+          "file": "form_v2_sweater_vest_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "sweater_vest",
+          "jp": "少し冷えてきたわね。……風邪、引かないでよ。",
+          "ruby": [
+            {
+              "base": "少し",
+              "reading": "すこし"
+            },
+            {
+              "base": "冷え",
+              "reading": "ひえ"
+            },
+            {
+              "base": "てきたわね。……",
+              "reading": ""
+            },
+            {
+              "base": "風邪",
+              "reading": "かぜ"
+            },
+            {
+              "base": "、",
+              "reading": ""
+            },
+            {
+              "base": "引か",
+              "reading": "ひか"
+            },
+            {
+              "base": "ないでよ。",
+              "reading": ""
+            }
+          ],
+          "cn": "有点冷起来了呢。……别感冒了。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_sweater_vest_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "sweater_vest",
+          "jp": "このベスト、意外と悪くないわね。",
+          "ruby": [
+            {
+              "base": "このベスト、",
+              "reading": ""
+            },
+            {
+              "base": "意外と",
+              "reading": "いがいと"
+            },
+            {
+              "base": "悪く",
+              "reading": "わるく"
+            },
+            {
+              "base": "ないわね。",
+              "reading": ""
+            }
+          ],
+          "cn": "这件背心，意外地还不错。",
+          "durationMs": 3800
+        },
+        {
+          "file": "form_v2_sweater_vest_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "sweater_vest",
+          "jp": "……温かい紅茶、淹れ直すわ。待ってて。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "温かい",
+              "reading": "あたたかい"
+            },
+            {
+              "base": "紅茶",
+              "reading": "こうちゃ"
+            },
+            {
+              "base": "、淹れ",
+              "reading": ""
+            },
+            {
+              "base": "直す",
+              "reading": "なおす"
+            },
+            {
+              "base": "わ。",
+              "reading": ""
+            },
+            {
+              "base": "待っ",
+              "reading": "まっ"
+            },
+            {
+              "base": "てて。",
+              "reading": ""
+            }
+          ],
+          "cn": "……我去重新泡壶热红茶。等一下。",
+          "durationMs": 4025
+        }
+      ]
+    },
+    {
+      "id": "twintail_dress",
+      "label": "双马尾连衣裙",
+      "description": "周日的双马尾与轻快裙摆。",
+      "accent": "#b0607a",
+      "snow": false,
+      "lines": [
+        {
+          "file": "form_v2_twintail_dress_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "twintail_dress",
+          "jp": "……何よ。この髪型、そんなにおかしい？",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "何",
+              "reading": "なに"
+            },
+            {
+              "base": "よ。この",
+              "reading": ""
+            },
+            {
+              "base": "髪型",
+              "reading": "かみがた"
+            },
+            {
+              "base": "、そんなにおかしい？",
+              "reading": ""
+            }
+          ],
+          "cn": "……干嘛。这个发型，有那么奇怪吗？",
+          "durationMs": 4025
+        },
+        {
+          "file": "form_v2_twintail_dress_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "twintail_dress",
+          "jp": "買い物に付き合ってるだけよ。……勘違いしないで。",
+          "ruby": [
+            {
+              "base": "買い物",
+              "reading": "かいもの"
+            },
+            {
+              "base": "に",
+              "reading": ""
+            },
+            {
+              "base": "付き合っ",
+              "reading": "つきあっ"
+            },
+            {
+              "base": "てるだけよ。……",
+              "reading": ""
+            },
+            {
+              "base": "勘違い",
+              "reading": "かんちがい"
+            },
+            {
+              "base": "しないで。",
+              "reading": ""
+            }
+          ],
+          "cn": "只是陪你买东西而已。……别误会了。",
+          "durationMs": 4400
+        },
+        {
+          "file": "form_v2_twintail_dress_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "twintail_dress",
+          "jp": "……あ、パンさん。……べ、別に欲しくなんかないわよ。",
+          "ruby": [
+            {
+              "base": "……あ、パンさん。……べ、",
+              "reading": ""
+            },
+            {
+              "base": "別に",
+              "reading": "べつに"
+            },
+            {
+              "base": "欲しく",
+              "reading": "ほしく"
+            },
+            {
+              "base": "なんかないわよ。",
+              "reading": ""
+            }
+          ],
+          "cn": "……啊，潘先生。……才、才没有想要呢。",
+          "durationMs": 4550
+        }
+      ]
+    },
+    {
+      "id": "apron",
+      "label": "烹饪围裙",
+      "description": "厨房里的认真侧影。",
+      "accent": "#b8784e",
+      "snow": false,
+      "lines": [
+        {
+          "file": "form_v2_apron_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "apron",
+          "jp": "料理は段取りが大事なの。……ちゃんと見てて。",
+          "ruby": [
+            {
+              "base": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "base": "は",
+              "reading": ""
+            },
+            {
+              "base": "段取り",
+              "reading": "だんどり"
+            },
+            {
+              "base": "が",
+              "reading": ""
+            },
+            {
+              "base": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "base": "なの。……ちゃんと",
+              "reading": ""
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "てて。",
+              "reading": ""
+            }
+          ],
+          "cn": "做菜讲究的是步骤安排。……好好看着。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_apron_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "apron",
+          "jp": "……味見？ 手を洗ってからにしなさい。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "味見",
+              "reading": "あじみ"
+            },
+            {
+              "base": "？ ",
+              "reading": ""
+            },
+            {
+              "base": "手",
+              "reading": "て"
+            },
+            {
+              "base": "を",
+              "reading": ""
+            },
+            {
+              "base": "洗っ",
+              "reading": "あらっ"
+            },
+            {
+              "base": "てからにしなさい。",
+              "reading": ""
+            }
+          ],
+          "cn": "……试味道？先把手的洗干净再说。",
+          "durationMs": 4025
+        },
+        {
+          "file": "form_v2_apron_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "apron",
+          "jp": "焦げてなんかないわ。……ちょっと、香ばしいだけよ。",
+          "ruby": [
+            {
+              "base": "焦げ",
+              "reading": "こげ"
+            },
+            {
+              "base": "てなんかないわ。……ちょっと、",
+              "reading": ""
+            },
+            {
+              "base": "香ばしい",
+              "reading": "こうばしい"
+            },
+            {
+              "base": "だけよ。",
+              "reading": ""
+            }
+          ],
+          "cn": "才没有烧焦。……只是稍微有点焦香而已。",
+          "durationMs": 4475
+        }
+      ]
+    },
+    {
+      "id": "burgundy_knit",
+      "label": "酒红针织裙",
+      "description": "居家时分的松弛暖意。",
+      "accent": "#8e3b4b",
+      "snow": true,
+      "lines": [
+        {
+          "file": "form_v2_burgundy_knit_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "burgundy_knit",
+          "jp": "家にいる時くらい、少し気を抜いてもいいでしょ。",
+          "ruby": [
+            {
+              "base": "家",
+              "reading": "いえ"
+            },
+            {
+              "base": "にいる",
+              "reading": ""
+            },
+            {
+              "base": "時",
+              "reading": "とき"
+            },
+            {
+              "base": "くらい、",
+              "reading": ""
+            },
+            {
+              "base": "少し",
+              "reading": "すこし"
+            },
+            {
+              "base": "気",
+              "reading": "き"
+            },
+            {
+              "base": "を",
+              "reading": ""
+            },
+            {
+              "base": "抜い",
+              "reading": "ぬい"
+            },
+            {
+              "base": "てもいいでしょ。",
+              "reading": ""
+            }
+          ],
+          "cn": "在家里的时候，稍微放松一点也没关系吧。",
+          "durationMs": 4325
+        },
+        {
+          "file": "form_v2_burgundy_knit_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "burgundy_knit",
+          "jp": "……こんな日は、猫とゆっくり過ごしたいわね。",
+          "ruby": [
+            {
+              "base": "……こんな",
+              "reading": ""
+            },
+            {
+              "base": "日",
+              "reading": "ひ"
+            },
+            {
+              "base": "は、",
+              "reading": ""
+            },
+            {
+              "base": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "base": "とゆっくり",
+              "reading": ""
+            },
+            {
+              "base": "過ごし",
+              "reading": "すごし"
+            },
+            {
+              "base": "たいわね。",
+              "reading": ""
+            }
+          ],
+          "cn": "……这种日子，真想和猫一起悠闲地度过呢。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_burgundy_knit_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "burgundy_knit",
+          "jp": "急ぐ用事もないんでしょ？ ……もう少し、いてもいいわよ。",
+          "ruby": [
+            {
+              "base": "急ぐ",
+              "reading": "いそぐ"
+            },
+            {
+              "base": "用事",
+              "reading": "ようじ"
+            },
+            {
+              "base": "もないんでしょ？ ……",
+              "reading": ""
+            },
+            {
+              "base": "もう少し",
+              "reading": "もうすこし"
+            },
+            {
+              "base": "、いてもいいわよ。",
+              "reading": ""
+            }
+          ],
+          "cn": "也没什么急事吧？……再待一会儿也可以哦。",
+          "durationMs": 4600
+        }
+      ]
+    },
+    {
+      "id": "orange_tshirt",
+      "label": "高马尾橘色T恤",
+      "description": "运动系高马尾，活力满格。",
+      "accent": "#c46a3c",
+      "snow": false,
+      "lines": [
+        {
+          "file": "form_v2_orange_tshirt_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "orange_tshirt",
+          "jp": "髪をまとめると、ずいぶん楽ね。",
+          "ruby": [
+            {
+              "base": "髪",
+              "reading": "かみ"
+            },
+            {
+              "base": "をまとめると、ずいぶん",
+              "reading": ""
+            },
+            {
+              "base": "楽",
+              "reading": "らく"
+            },
+            {
+              "base": "ね。",
+              "reading": ""
+            }
+          ],
+          "cn": "把头发扎起来，真是轻松不少。",
+          "durationMs": 3725
+        },
+        {
+          "file": "form_v2_orange_tshirt_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "orange_tshirt",
+          "jp": "……どこ見てるのよ。視線が気持ち悪いわ。",
+          "ruby": [
+            {
+              "base": "……どこ",
+              "reading": ""
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "てるのよ。",
+              "reading": ""
+            },
+            {
+              "base": "視線",
+              "reading": "しせん"
+            },
+            {
+              "base": "が",
+              "reading": ""
+            },
+            {
+              "base": "気持ち",
+              "reading": "きもち"
+            },
+            {
+              "base": "悪い",
+              "reading": "わるい"
+            },
+            {
+              "base": "わ。",
+              "reading": ""
+            }
+          ],
+          "cn": "……你在看哪里啊。视线真让人不舒服。",
+          "durationMs": 4100
+        },
+        {
+          "file": "form_v2_orange_tshirt_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "orange_tshirt",
+          "jp": "たまには体を動かすのも、悪くないわね。",
+          "ruby": [
+            {
+              "base": "たまには",
+              "reading": ""
+            },
+            {
+              "base": "体",
+              "reading": "からだ"
+            },
+            {
+              "base": "を",
+              "reading": ""
+            },
+            {
+              "base": "動かす",
+              "reading": "うごかす"
+            },
+            {
+              "base": "のも、",
+              "reading": ""
+            },
+            {
+              "base": "悪く",
+              "reading": "わるく"
+            },
+            {
+              "base": "ないわね。",
+              "reading": ""
+            }
+          ],
+          "cn": "偶尔活动活动身体，也不错呢。",
+          "durationMs": 4025
+        }
+      ]
+    },
+    {
+      "id": "tuxedo",
+      "label": "高马尾燕尾服",
+      "description": "舞会准备的利落礼服。",
+      "accent": "#4b4f6b",
+      "snow": false,
+      "lines": [
+        {
+          "file": "form_v2_tuxedo_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "tuxedo",
+          "jp": "……似合ってる？ 当然よ、誰だと思ってるの。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "似合っ",
+              "reading": "にあっ"
+            },
+            {
+              "base": "てる？ ",
+              "reading": ""
+            },
+            {
+              "base": "当然",
+              "reading": "とうぜん"
+            },
+            {
+              "base": "よ、",
+              "reading": ""
+            },
+            {
+              "base": "誰",
+              "reading": "だれ"
+            },
+            {
+              "base": "だと",
+              "reading": ""
+            },
+            {
+              "base": "思っ",
+              "reading": "おもっ"
+            },
+            {
+              "base": "てるの。",
+              "reading": ""
+            }
+          ],
+          "cn": "……合适吗？当然，你以为我是谁。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_tuxedo_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "tuxedo",
+          "jp": "プロムの準備、……私に任せておけば大丈夫よ。",
+          "ruby": [
+            {
+              "base": "プロムの",
+              "reading": ""
+            },
+            {
+              "base": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "base": "、……",
+              "reading": ""
+            },
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "に",
+              "reading": ""
+            },
+            {
+              "base": "任せ",
+              "reading": "まかせ"
+            },
+            {
+              "base": "ておけば",
+              "reading": ""
+            },
+            {
+              "base": "大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "base": "よ。",
+              "reading": ""
+            }
+          ],
+          "cn": "舞会的准备，……交给我就没问题。",
+          "durationMs": 4250
+        },
+        {
+          "file": "form_v2_tuxedo_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "tuxedo",
+          "jp": "……変な目で見ないで。ただの衣装よ。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "変",
+              "reading": "へん"
+            },
+            {
+              "base": "な",
+              "reading": ""
+            },
+            {
+              "base": "目",
+              "reading": "め"
+            },
+            {
+              "base": "で",
+              "reading": ""
+            },
+            {
+              "base": "見",
+              "reading": "み"
+            },
+            {
+              "base": "ないで。ただの",
+              "reading": ""
+            },
+            {
+              "base": "衣装",
+              "reading": "いしょう"
+            },
+            {
+              "base": "よ。",
+              "reading": ""
+            }
+          ],
+          "cn": "……别用奇怪的眼神看。只是演出服而已。",
+          "durationMs": 3950
+        }
+      ]
+    },
+    {
+      "id": "beret_date",
+      "label": "白色贝雷帽约会服",
+      "description": "周六的特别约会装扮。",
+      "accent": "#9b6d7f",
+      "snow": true,
+      "lines": [
+        {
+          "file": "form_v2_beret_date_0.wav",
+          "index": 0,
+          "action": "FormLine",
+          "formId": "beret_date",
+          "jp": "……待った？ 今日は少し、楽しみだったの。",
+          "ruby": [
+            {
+              "base": "……",
+              "reading": ""
+            },
+            {
+              "base": "待っ",
+              "reading": "まっ"
+            },
+            {
+              "base": "た？ ",
+              "reading": ""
+            },
+            {
+              "base": "今日",
+              "reading": "きょう"
+            },
+            {
+              "base": "は",
+              "reading": ""
+            },
+            {
+              "base": "少し",
+              "reading": "すこし"
+            },
+            {
+              "base": "、",
+              "reading": ""
+            },
+            {
+              "base": "楽しみ",
+              "reading": "たのしみ"
+            },
+            {
+              "base": "だったの。",
+              "reading": ""
+            }
+          ],
+          "cn": "……等很久了吗？今天稍微有点期待呢。",
+          "durationMs": 4175
+        },
+        {
+          "file": "form_v2_beret_date_1.wav",
+          "index": 1,
+          "action": "FormLine",
+          "formId": "beret_date",
+          "jp": "……あなたの人生、私にくれる？",
+          "ruby": [
+            {
+              "base": "……あなたの",
+              "reading": ""
+            },
+            {
+              "base": "人生",
+              "reading": "じんせい"
+            },
+            {
+              "base": "、",
+              "reading": ""
+            },
+            {
+              "base": "私",
+              "reading": "わたし"
+            },
+            {
+              "base": "にくれる？",
+              "reading": ""
+            }
+          ],
+          "cn": "……你的人生，愿意交给我吗？",
+          "durationMs": 3725
+        },
+        {
+          "file": "form_v2_beret_date_2.wav",
+          "index": 2,
+          "action": "FormLine",
+          "formId": "beret_date",
+          "jp": "こうして並んで歩くのも、……悪くないわね。",
+          "ruby": [
+            {
+              "base": "こうして",
+              "reading": ""
+            },
+            {
+              "base": "並ん",
+              "reading": "ならん"
+            },
+            {
+              "base": "で",
+              "reading": ""
+            },
+            {
+              "base": "歩く",
+              "reading": "あるく"
+            },
+            {
+              "base": "のも、……",
+              "reading": ""
+            },
+            {
+              "base": "悪く",
+              "reading": "わるく"
+            },
+            {
+              "base": "ないわね。",
+              "reading": ""
+            }
+          ],
+          "cn": "像这样并肩走着，……也不错呢。",
+          "durationMs": 4175
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "id": "line_normal",
+      "file": "line_normal.wav",
+      "action": "Greet",
+      "jp": "お疲れ様です。",
+      "ruby": [
+        {
+          "base": "お疲れ様",
+          "reading": "おつかれさま"
+        },
+        {
+          "base": "です。",
+          "reading": ""
+        }
+      ],
+      "cn": "辛苦了。",
+      "formId": null,
+      "durationMs": 1900
+    },
+    {
+      "id": "greet_1",
+      "file": "greet_1.wav",
+      "action": "Greet",
+      "jp": "……何か用ですか？",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "何",
+          "reading": "なに"
+        },
+        {
+          "base": "か",
+          "reading": ""
+        },
+        {
+          "base": "用",
+          "reading": "よう"
+        },
+        {
+          "base": "ですか？",
+          "reading": ""
+        }
+      ],
+      "cn": "……有什么事吗？",
+      "formId": null,
+      "durationMs": 1540
+    },
+    {
+      "id": "greet_2",
+      "file": "greet_2.wav",
+      "action": "Greet",
+      "jp": "ふん、また来たのね。",
+      "ruby": [
+        {
+          "base": "ふん、また",
+          "reading": ""
+        },
+        {
+          "base": "来",
+          "reading": "き"
+        },
+        {
+          "base": "たのね。",
+          "reading": ""
+        }
+      ],
+      "cn": "哼，又来了啊。",
+      "formId": null,
+      "durationMs": 2700
+    },
+    {
+      "id": "greet_4",
+      "file": "greet_4.wav",
+      "action": "Greet",
+      "jp": "またあなた？……まあ、いいけど。",
+      "ruby": [
+        {
+          "base": "またあなた？……まあ、いいけど。",
+          "reading": ""
+        }
+      ],
+      "cn": "又是你？……算了，也行吧。",
+      "formId": null,
+      "durationMs": 4392
+    },
+    {
+      "id": "line_head",
+      "file": "line_head.wav",
+      "action": "HeadPat",
+      "jp": "……撫でるなら、優しくしてください。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "撫でる",
+          "reading": "なでる"
+        },
+        {
+          "base": "なら、",
+          "reading": ""
+        },
+        {
+          "base": "優しく",
+          "reading": "やさしく"
+        },
+        {
+          "base": "してください。",
+          "reading": ""
+        }
+      ],
+      "cn": "……要摸的话，请温柔一点。",
+      "formId": null,
+      "durationMs": 3500
+    },
+    {
+      "id": "head_1",
+      "file": "head_1.wav",
+      "action": "HeadPat",
+      "jp": "……もう少しだけ、なら。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "もう少し",
+          "reading": "もうすこし"
+        },
+        {
+          "base": "だけ、なら。",
+          "reading": ""
+        }
+      ],
+      "cn": "……如果只是再一会儿的话。",
+      "formId": null,
+      "durationMs": 2980
+    },
+    {
+      "id": "head_2",
+      "file": "head_2.wav",
+      "action": "HeadPat",
+      "jp": "猫扱いしないでください。",
+      "ruby": [
+        {
+          "base": "猫",
+          "reading": "ねこ"
+        },
+        {
+          "base": "扱い",
+          "reading": "あつかい"
+        },
+        {
+          "base": "しないでください。",
+          "reading": ""
+        }
+      ],
+      "cn": "请不要把我当猫对待。",
+      "formId": null,
+      "durationMs": 2580
+    },
+    {
+      "id": "head_3",
+      "file": "head_3.wav",
+      "action": "HeadPat",
+      "jp": "……嫌いじゃない、けど。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "嫌い",
+          "reading": "きらい"
+        },
+        {
+          "base": "じゃない、けど。",
+          "reading": ""
+        }
+      ],
+      "cn": "……也不是讨厌，只是。",
+      "formId": null,
+      "durationMs": 2700
+    },
+    {
+      "id": "head_4",
+      "file": "head_4.wav",
+      "action": "HeadPat",
+      "jp": "……別に、嬉しくないけど。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "別",
+          "reading": "べつ"
+        },
+        {
+          "base": "に、",
+          "reading": ""
+        },
+        {
+          "base": "嬉しく",
+          "reading": "うれしく"
+        },
+        {
+          "base": "ないけど。",
+          "reading": ""
+        }
+      ],
+      "cn": "……没什么，才没有高兴。",
+      "formId": null,
+      "durationMs": 2918
+    },
+    {
+      "id": "head_5",
+      "file": "head_5.wav",
+      "action": "HeadPat",
+      "jp": "撫でるなら、もう少し優しく。",
+      "ruby": [
+        {
+          "base": "撫でる",
+          "reading": "なでる"
+        },
+        {
+          "base": "なら、",
+          "reading": ""
+        },
+        {
+          "base": "もう少し",
+          "reading": "もうすこし"
+        },
+        {
+          "base": "優しく",
+          "reading": "やさしく"
+        },
+        {
+          "base": "。",
+          "reading": ""
+        }
+      ],
+      "cn": "要摸就再温柔一点。",
+      "formId": null,
+      "durationMs": 2485
+    },
+    {
+      "id": "head_6",
+      "file": "head_6.wav",
+      "action": "HeadPat",
+      "jp": "……バカにしてるでしょ。",
+      "ruby": [
+        {
+          "base": "……バカにしてるでしょ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……你在耍我吧。",
+      "formId": null,
+      "durationMs": 1283
+    },
+    {
+      "id": "surprise_0",
+      "file": "surprise_0.wav",
+      "action": "Surprise",
+      "jp": "……っ、いきなり何？",
+      "ruby": [
+        {
+          "base": "……っ、いきなり",
+          "reading": ""
+        },
+        {
+          "base": "何",
+          "reading": "なに"
+        },
+        {
+          "base": "？",
+          "reading": ""
+        }
+      ],
+      "cn": "……唔，突然干什么？",
+      "formId": null,
+      "durationMs": 2020
+    },
+    {
+      "id": "surprise_1",
+      "file": "surprise_1.wav",
+      "action": "Surprise",
+      "jp": "びっくりするじゃない。",
+      "ruby": [
+        {
+          "base": "びっくりするじゃない。",
+          "reading": ""
+        }
+      ],
+      "cn": "吓我一跳。",
+      "formId": null,
+      "durationMs": 2060
+    },
+    {
+      "id": "surprise_2",
+      "file": "surprise_2.wav",
+      "action": "Surprise",
+      "jp": "もう……落ち着きなさい。",
+      "ruby": [
+        {
+          "base": "もう……",
+          "reading": ""
+        },
+        {
+          "base": "落ち着き",
+          "reading": "おちつき"
+        },
+        {
+          "base": "なさい。",
+          "reading": ""
+        }
+      ],
+      "cn": "真是的……冷静一点。",
+      "formId": null,
+      "durationMs": 3060
+    },
+    {
+      "id": "surprise_3",
+      "file": "surprise_3.wav",
+      "action": "Surprise",
+      "jp": "ひゃっ……！？",
+      "ruby": [
+        {
+          "base": "ひゃっ……！？",
+          "reading": ""
+        }
+      ],
+      "cn": "呀……！？",
+      "formId": null,
+      "durationMs": 928
+    },
+    {
+      "id": "surprise_4",
+      "file": "surprise_4.wav",
+      "action": "Surprise",
+      "jp": "ど、どうしたのよ。",
+      "ruby": [
+        {
+          "base": "ど、どうしたのよ。",
+          "reading": ""
+        }
+      ],
+      "cn": "怎、怎么了。",
+      "formId": null,
+      "durationMs": 1794
+    },
+    {
+      "id": "line_annoyed",
+      "file": "line_annoyed.wav",
+      "action": "Annoyed",
+      "jp": "……何度も触らないでください。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "何",
+          "reading": "なん"
+        },
+        {
+          "base": "度",
+          "reading": "ど"
+        },
+        {
+          "base": "も",
+          "reading": ""
+        },
+        {
+          "base": "触ら",
+          "reading": "さわら"
+        },
+        {
+          "base": "ないでください。",
+          "reading": ""
+        }
+      ],
+      "cn": "……请不要反复碰我。",
+      "formId": null,
+      "durationMs": 2780
+    },
+    {
+      "id": "annoy_1",
+      "file": "annoy_1.wav",
+      "action": "Annoyed",
+      "jp": "いい加減にしてください。",
+      "ruby": [
+        {
+          "base": "いい",
+          "reading": ""
+        },
+        {
+          "base": "加減",
+          "reading": "かげん"
+        },
+        {
+          "base": "にしてください。",
+          "reading": ""
+        }
+      ],
+      "cn": "请适可而止。",
+      "formId": null,
+      "durationMs": 2660
+    },
+    {
+      "id": "annoy_2",
+      "file": "annoy_2.wav",
+      "action": "Annoyed",
+      "jp": "……距離感、というものがあります。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "距離",
+          "reading": "きょり"
+        },
+        {
+          "base": "感",
+          "reading": "かん"
+        },
+        {
+          "base": "、というものがあります。",
+          "reading": ""
+        }
+      ],
+      "cn": "……人和人之间，是有距离感的。",
+      "formId": null,
+      "durationMs": 3540
+    },
+    {
+      "id": "annoy_3",
+      "file": "annoy_3.wav",
+      "action": "Annoyed",
+      "jp": "手、離してください。",
+      "ruby": [
+        {
+          "base": "手",
+          "reading": "て"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "離し",
+          "reading": "はなし"
+        },
+        {
+          "base": "てください。",
+          "reading": ""
+        }
+      ],
+      "cn": "请把手拿开。",
+      "formId": null,
+      "durationMs": 2620
+    },
+    {
+      "id": "annoy_4",
+      "file": "annoy_4.wav",
+      "action": "Annoyed",
+      "jp": "本当に……困った人ね。",
+      "ruby": [
+        {
+          "base": "本当に",
+          "reading": "ほんとうに"
+        },
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "困っ",
+          "reading": "こまっ"
+        },
+        {
+          "base": "た",
+          "reading": ""
+        },
+        {
+          "base": "人",
+          "reading": "ひと"
+        },
+        {
+          "base": "ね。",
+          "reading": ""
+        }
+      ],
+      "cn": "真是的……拿你没办法。",
+      "formId": null,
+      "durationMs": 2702
+    },
+    {
+      "id": "annoy_5",
+      "file": "annoy_5.wav",
+      "action": "Annoyed",
+      "jp": "触らないで。触らないでって言ってるでしょ。",
+      "ruby": [
+        {
+          "base": "触ら",
+          "reading": "さわら"
+        },
+        {
+          "base": "ないで。",
+          "reading": ""
+        },
+        {
+          "base": "触ら",
+          "reading": "さわら"
+        },
+        {
+          "base": "ないでって",
+          "reading": ""
+        },
+        {
+          "base": "言っ",
+          "reading": "いっ"
+        },
+        {
+          "base": "てるでしょ。",
+          "reading": ""
+        }
+      ],
+      "cn": "别碰。不是说了别碰吗。",
+      "formId": null,
+      "durationMs": 3491
+    },
+    {
+      "id": "annoy_6",
+      "file": "annoy_6.wav",
+      "action": "Annoyed",
+      "jp": "……もう、離れて。",
+      "ruby": [
+        {
+          "base": "……もう、",
+          "reading": ""
+        },
+        {
+          "base": "離れ",
+          "reading": "はなれ"
+        },
+        {
+          "base": "て。",
+          "reading": ""
+        }
+      ],
+      "cn": "……够了，离我远点。",
+      "formId": null,
+      "durationMs": 1431
+    },
+    {
+      "id": "greet_5",
+      "file": "greet_5.wav",
+      "action": "Annoyed",
+      "jp": "用がないなら、そっとしておいて。",
+      "ruby": [
+        {
+          "base": "用",
+          "reading": "よう"
+        },
+        {
+          "base": "がないなら、そっとしておいて。",
+          "reading": ""
+        }
+      ],
+      "cn": "没事的话，就让我安静待着。",
+      "formId": null,
+      "durationMs": 3379
+    },
+    {
+      "id": "drag_0",
+      "file": "drag_0.wav",
+      "action": "DragRight",
+      "jp": "……どこへ連れて行くの？",
+      "ruby": [
+        {
+          "base": "……どこへ",
+          "reading": ""
+        },
+        {
+          "base": "連れ",
+          "reading": "つれ"
+        },
+        {
+          "base": "て",
+          "reading": ""
+        },
+        {
+          "base": "行く",
+          "reading": "いく"
+        },
+        {
+          "base": "の？",
+          "reading": ""
+        }
+      ],
+      "cn": "……你要带我去哪儿？",
+      "formId": null,
+      "durationMs": 2460
+    },
+    {
+      "id": "drag_2",
+      "file": "drag_2.wav",
+      "action": "DragRight",
+      "jp": "わ、私をどこへ連れて行くつもり？",
+      "ruby": [
+        {
+          "base": "わ、",
+          "reading": ""
+        },
+        {
+          "base": "私",
+          "reading": "わたし"
+        },
+        {
+          "base": "をどこへ",
+          "reading": ""
+        },
+        {
+          "base": "連れ",
+          "reading": "つれ"
+        },
+        {
+          "base": "て",
+          "reading": ""
+        },
+        {
+          "base": "行く",
+          "reading": "いく"
+        },
+        {
+          "base": "つもり？",
+          "reading": ""
+        }
+      ],
+      "cn": "你、你想把我带到哪里去？",
+      "formId": null,
+      "durationMs": 3414
+    },
+    {
+      "id": "drag_1",
+      "file": "drag_1.wav",
+      "action": "Land",
+      "jp": "……ここ、落ち着かないわ。",
+      "ruby": [
+        {
+          "base": "……ここ、",
+          "reading": ""
+        },
+        {
+          "base": "落ち着か",
+          "reading": "おちつか"
+        },
+        {
+          "base": "ないわ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……这里让人静不下心。",
+      "formId": null,
+      "durationMs": 2500
+    },
+    {
+      "id": "greet_6",
+      "file": "greet_6.wav",
+      "action": "Observe",
+      "jp": "……視線、感じるわよ。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "視線",
+          "reading": "しせん"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "感じる",
+          "reading": "かんじる"
+        },
+        {
+          "base": "わよ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……我感觉到你的视线了哦。",
+      "formId": null,
+      "durationMs": 3095
+    },
+    {
+      "id": "hover_1",
+      "file": "hover_1.wav",
+      "action": "Observe",
+      "jp": "……何？そんなに見つめないで。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "何",
+          "reading": "なに"
+        },
+        {
+          "base": "？そんなに",
+          "reading": ""
+        },
+        {
+          "base": "見つめ",
+          "reading": "みつめ"
+        },
+        {
+          "base": "ないで。",
+          "reading": ""
+        }
+      ],
+      "cn": "……什么？别那样盯着看。",
+      "formId": null,
+      "durationMs": 2743
+    },
+    {
+      "id": "happy_1",
+      "file": "happy_1.wav",
+      "action": "Happy",
+      "jp": "……悪くないわね。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "悪く",
+          "reading": "わるく"
+        },
+        {
+          "base": "ないわね。",
+          "reading": ""
+        }
+      ],
+      "cn": "……还不错嘛。",
+      "formId": null,
+      "durationMs": 2297
+    },
+    {
+      "id": "happy_2",
+      "file": "happy_2.wav",
+      "action": "Happy",
+      "jp": "……少しだけ、嬉しいかもしれないわ。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "だけ、",
+          "reading": ""
+        },
+        {
+          "base": "嬉しい",
+          "reading": "うれしい"
+        },
+        {
+          "base": "かもしれないわ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……也许，有一点点开心吧。",
+      "formId": null,
+      "durationMs": 2941
+    },
+    {
+      "id": "sleep_1",
+      "file": "sleep_1.wav",
+      "action": "Sleepy",
+      "jp": "……少し、眠くなってきたわ。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "眠く",
+          "reading": "ねむく"
+        },
+        {
+          "base": "なってきたわ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……有点困了。",
+      "formId": null,
+      "durationMs": 2380
+    },
+    {
+      "id": "book_1",
+      "file": "book_1.wav",
+      "action": "ReadBook",
+      "jp": "この本、一緒に読んでみる？",
+      "ruby": [
+        {
+          "base": "この",
+          "reading": ""
+        },
+        {
+          "base": "本",
+          "reading": "ほん"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "一緒",
+          "reading": "いっしょ"
+        },
+        {
+          "base": "に",
+          "reading": ""
+        },
+        {
+          "base": "読ん",
+          "reading": "よん"
+        },
+        {
+          "base": "でみる？",
+          "reading": ""
+        }
+      ],
+      "cn": "这本书，要一起读读看吗？",
+      "formId": null,
+      "durationMs": 2193
+    },
+    {
+      "id": "book_2",
+      "file": "book_2.wav",
+      "action": "ReadBook",
+      "jp": "ここ、面白いわ。あなたはどう思う？",
+      "ruby": [
+        {
+          "base": "ここ、",
+          "reading": ""
+        },
+        {
+          "base": "面白い",
+          "reading": "おもしろい"
+        },
+        {
+          "base": "わ。あなたはどう",
+          "reading": ""
+        },
+        {
+          "base": "思う",
+          "reading": "おもう"
+        },
+        {
+          "base": "？",
+          "reading": ""
+        }
+      ],
+      "cn": "这里很有趣。你觉得呢？",
+      "formId": null,
+      "durationMs": 4468
+    },
+    {
+      "id": "tea_1",
+      "file": "tea_1.wav",
+      "action": "TeaBreak",
+      "jp": "紅茶が入ったわ。熱いうちにどうぞ。",
+      "ruby": [
+        {
+          "base": "紅茶",
+          "reading": "こうちゃ"
+        },
+        {
+          "base": "が",
+          "reading": ""
+        },
+        {
+          "base": "入っ",
+          "reading": "はいっ"
+        },
+        {
+          "base": "たわ。",
+          "reading": ""
+        },
+        {
+          "base": "熱い",
+          "reading": "あつい"
+        },
+        {
+          "base": "うちにどうぞ。",
+          "reading": ""
+        }
+      ],
+      "cn": "红茶泡好了。趁热喝吧。",
+      "formId": null,
+      "durationMs": 3200
+    },
+    {
+      "id": "tea_2",
+      "file": "tea_2.wav",
+      "action": "TeaBreak",
+      "jp": "あなたの分もあるわ。一緒にひと息つきましょう。",
+      "ruby": [
+        {
+          "base": "あなたの",
+          "reading": ""
+        },
+        {
+          "base": "分",
+          "reading": "ぶん"
+        },
+        {
+          "base": "もあるわ。",
+          "reading": ""
+        },
+        {
+          "base": "一緒",
+          "reading": "いっしょ"
+        },
+        {
+          "base": "に",
+          "reading": ""
+        },
+        {
+          "base": "ひと息",
+          "reading": "ひといき"
+        },
+        {
+          "base": "つきましょう。",
+          "reading": ""
+        }
+      ],
+      "cn": "也有你的一份。一起歇口气吧。",
+      "formId": null,
+      "durationMs": 4103
+    },
+    {
+      "id": "focus_end_1",
+      "file": "focus_end_1.wav",
+      "action": "FocusDone",
+      "jp": "時間よ。少し目を休めましょう。",
+      "ruby": [
+        {
+          "base": "時間",
+          "reading": "じかん"
+        },
+        {
+          "base": "よ。",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "目",
+          "reading": "め"
+        },
+        {
+          "base": "を",
+          "reading": ""
+        },
+        {
+          "base": "休め",
+          "reading": "やすめ"
+        },
+        {
+          "base": "ましょう。",
+          "reading": ""
+        }
+      ],
+      "cn": "时间到了。让眼睛休息一下吧。",
+      "formId": null,
+      "durationMs": 3579
+    },
+    {
+      "id": "focus_end_2",
+      "file": "focus_end_2.wav",
+      "action": "FocusDone",
+      "jp": "お疲れさま。そろそろ休憩にしましょうか。",
+      "ruby": [
+        {
+          "base": "お疲れさま",
+          "reading": "おつかれさま"
+        },
+        {
+          "base": "。そろそろ",
+          "reading": ""
+        },
+        {
+          "base": "休憩",
+          "reading": "きゅうけい"
+        },
+        {
+          "base": "にしましょうか。",
+          "reading": ""
+        }
+      ],
+      "cn": "辛苦了。差不多该休息了吧。",
+      "formId": null,
+      "durationMs": 3251
+    },
+    {
+      "id": "think_1",
+      "file": "think_1.wav",
+      "action": "Think",
+      "jp": "……少し、考えさせて。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "考え",
+          "reading": "かんがえ"
+        },
+        {
+          "base": "させて。",
+          "reading": ""
+        }
+      ],
+      "cn": "……让我稍微想想。",
+      "formId": null,
+      "durationMs": 2276
+    },
+    {
+      "id": "done_1",
+      "file": "done_1.wav",
+      "action": "Done",
+      "jp": "……返事、したわよ。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "返事",
+          "reading": "へんじ"
+        },
+        {
+          "base": "、したわよ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……我回答过了哦。",
+      "formId": null,
+      "durationMs": 1706
+    },
+    {
+      "id": "done_2",
+      "file": "done_2.wav",
+      "action": "Done",
+      "jp": "……これで、伝わったかしら。",
+      "ruby": [
+        {
+          "base": "……これで、",
+          "reading": ""
+        },
+        {
+          "base": "伝わっ",
+          "reading": "つたわっ"
+        },
+        {
+          "base": "たかしら。",
+          "reading": ""
+        }
+      ],
+      "cn": "……这样，应该传达清楚了吧。",
+      "formId": null,
+      "durationMs": 2962
+    },
+    {
+      "id": "stop_1",
+      "file": "stop_1.wav",
+      "action": "Stopped",
+      "jp": "……ここで止めるのね。",
+      "ruby": [
+        {
+          "base": "……ここで",
+          "reading": ""
+        },
+        {
+          "base": "止める",
+          "reading": "とめる"
+        },
+        {
+          "base": "のね。",
+          "reading": ""
+        }
+      ],
+      "cn": "……就在这里停下啊。",
+      "formId": null,
+      "durationMs": 1244
+    },
+    {
+      "id": "error_1",
+      "file": "error_1.wav",
+      "action": "Failed",
+      "jp": "……うまく届かなかったみたい。もう一度、試して。",
+      "ruby": [
+        {
+          "base": "……うまく",
+          "reading": ""
+        },
+        {
+          "base": "届か",
+          "reading": "とどか"
+        },
+        {
+          "base": "なかったみたい。",
+          "reading": ""
+        },
+        {
+          "base": "もう一度",
+          "reading": "もういちど"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "試し",
+          "reading": "ためし"
+        },
+        {
+          "base": "て。",
+          "reading": ""
+        }
+      ],
+      "cn": "……好像没能顺利送到。再试一次吧。",
+      "formId": null,
+      "durationMs": 3904
+    },
+    {
+      "id": "walk_1",
+      "file": "walk_1.wav",
+      "action": "WalkRight",
+      "jp": "……少し、歩こうかしら。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "歩こ",
+          "reading": "あるこ"
+        },
+        {
+          "base": "うかしら。",
+          "reading": ""
+        }
+      ],
+      "cn": "……稍微走一走吧。",
+      "formId": null,
+      "durationMs": 2301
+    },
+    {
+      "id": "return_1",
+      "file": "return_1.wav",
+      "action": "Wake",
+      "jp": "……おかえり。待ってたわけじゃないけど。",
+      "ruby": [
+        {
+          "base": "……おかえり。",
+          "reading": ""
+        },
+        {
+          "base": "待っ",
+          "reading": "まっ"
+        },
+        {
+          "base": "てたわけじゃないけど。",
+          "reading": ""
+        }
+      ],
+      "cn": "……欢迎回来。才没有在等你。",
+      "formId": null,
+      "durationMs": 3183
+    },
+    {
+      "id": "idle_0",
+      "file": "idle_0.wav",
+      "action": "Mutter",
+      "jp": "……静かね。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "静か",
+          "reading": "しずか"
+        },
+        {
+          "base": "ね。",
+          "reading": ""
+        }
+      ],
+      "cn": "……真安静啊。",
+      "formId": null,
+      "durationMs": 1220
+    },
+    {
+      "id": "idle_1",
+      "file": "idle_1.wav",
+      "action": "Mutter",
+      "jp": "紅茶が美味しい。",
+      "ruby": [
+        {
+          "base": "紅茶",
+          "reading": "こうちゃ"
+        },
+        {
+          "base": "が",
+          "reading": ""
+        },
+        {
+          "base": "美味しい",
+          "reading": "おいしい"
+        },
+        {
+          "base": "。",
+          "reading": ""
+        }
+      ],
+      "cn": "红茶很好喝。",
+      "formId": null,
+      "durationMs": 1180
+    },
+    {
+      "id": "idle_2",
+      "file": "idle_2.wav",
+      "action": "Mutter",
+      "jp": "……アンタ、またサボってるの？",
+      "ruby": [
+        {
+          "base": "……アンタ、またサボってるの？",
+          "reading": ""
+        }
+      ],
+      "cn": "……你又在偷懒吗？",
+      "formId": null,
+      "durationMs": 3220
+    },
+    {
+      "id": "idle_3",
+      "file": "idle_3.wav",
+      "action": "Mutter",
+      "jp": "本でも読んだらどう？",
+      "ruby": [
+        {
+          "base": "本",
+          "reading": "ほん"
+        },
+        {
+          "base": "でも",
+          "reading": ""
+        },
+        {
+          "base": "読ん",
+          "reading": "よん"
+        },
+        {
+          "base": "だらどう？",
+          "reading": ""
+        }
+      ],
+      "cn": "读本书怎么样？",
+      "formId": null,
+      "durationMs": 1780
+    },
+    {
+      "id": "idle_4",
+      "file": "idle_4.wav",
+      "action": "Mutter",
+      "jp": "……あなた、そういうとこ、だらしないわね。",
+      "ruby": [
+        {
+          "base": "……あなた、そういうとこ、だらしないわね。",
+          "reading": ""
+        }
+      ],
+      "cn": "……你那种地方，真是散漫呢。",
+      "formId": null,
+      "durationMs": 3574
+    },
+    {
+      "id": "idle_5",
+      "file": "idle_5.wav",
+      "action": "Mutter",
+      "jp": "ちゃんと自分で考えなさいよ。",
+      "ruby": [
+        {
+          "base": "ちゃんと",
+          "reading": ""
+        },
+        {
+          "base": "自分",
+          "reading": "じぶん"
+        },
+        {
+          "base": "で",
+          "reading": ""
+        },
+        {
+          "base": "考え",
+          "reading": "かんがえ"
+        },
+        {
+          "base": "なさいよ。",
+          "reading": ""
+        }
+      ],
+      "cn": "好好自己想一想啊。",
+      "formId": null,
+      "durationMs": 2047
+    },
+    {
+      "id": "idle_6",
+      "file": "idle_6.wav",
+      "action": "Mutter",
+      "jp": "……少し、静かなのも悪くないわ。",
+      "ruby": [
+        {
+          "base": "……",
+          "reading": ""
+        },
+        {
+          "base": "少し",
+          "reading": "すこし"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "静か",
+          "reading": "しずか"
+        },
+        {
+          "base": "なのも",
+          "reading": ""
+        },
+        {
+          "base": "悪く",
+          "reading": "わるく"
+        },
+        {
+          "base": "ないわ。",
+          "reading": ""
+        }
+      ],
+      "cn": "……稍微安静一会儿也不坏。",
+      "formId": null,
+      "durationMs": 2734
+    },
+    {
+      "id": "greet_3",
+      "file": "greet_3.wav",
+      "action": "Mutter",
+      "jp": "静かにして。読書中なの。",
+      "ruby": [
+        {
+          "base": "静か",
+          "reading": "しずか"
+        },
+        {
+          "base": "にして。",
+          "reading": ""
+        },
+        {
+          "base": "読書",
+          "reading": "どくしょ"
+        },
+        {
+          "base": "中",
+          "reading": "ちゅう"
+        },
+        {
+          "base": "なの。",
+          "reading": ""
+        }
+      ],
+      "cn": "安静一点。我在看书。",
+      "formId": null,
+      "durationMs": 3620
+    },
+    {
+      "id": "start_morning",
+      "file": "start_morning.wav",
+      "action": "Startup",
+      "jp": "おはようございます。今日も頑張りなさい。",
+      "ruby": [
+        {
+          "base": "おはようございます。",
+          "reading": ""
+        },
+        {
+          "base": "今日",
+          "reading": "きょう"
+        },
+        {
+          "base": "も",
+          "reading": ""
+        },
+        {
+          "base": "頑張り",
+          "reading": "がんばり"
+        },
+        {
+          "base": "なさい。",
+          "reading": ""
+        }
+      ],
+      "cn": "早上好。今天也要加油。",
+      "formId": null,
+      "durationMs": 3700
+    },
+    {
+      "id": "start_noon",
+      "file": "start_noon.wav",
+      "action": "Startup",
+      "jp": "こんにちは。お昼、食べた？",
+      "ruby": [
+        {
+          "base": "こんにちは。",
+          "reading": ""
+        },
+        {
+          "base": "お昼",
+          "reading": "おひる"
+        },
+        {
+          "base": "、",
+          "reading": ""
+        },
+        {
+          "base": "食べ",
+          "reading": "たべ"
+        },
+        {
+          "base": "た？",
+          "reading": ""
+        }
+      ],
+      "cn": "你好。午饭吃了吗？",
+      "formId": null,
+      "durationMs": 3580
+    },
+    {
+      "id": "start_night",
+      "file": "start_night.wav",
+      "action": "Startup",
+      "jp": "こんばんは。……まだ起きてるの？",
+      "ruby": [
+        {
+          "base": "こんばんは。……まだ",
+          "reading": ""
+        },
+        {
+          "base": "起き",
+          "reading": "おき"
+        },
+        {
+          "base": "てるの？",
+          "reading": ""
+        }
+      ],
+      "cn": "晚上好。……还没睡吗？",
+      "formId": null,
+      "durationMs": 3820
+    }
+  ]
+}
